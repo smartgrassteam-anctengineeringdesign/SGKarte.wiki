@@ -1,1 +1,4 @@
 Welcome to the SGKarte wiki!
+
+2018年度エンジニアリングデザインスマートグラスチーム作成アプリ「SGカルテ」
+Member: Yuji Kamada, Yugo Takashima, Syota Tamai, Yuto Itasaka Meister: Masayuki Inogami
